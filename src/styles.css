@@ -1,0 +1,10 @@
+/* You can add global styles to this file, and also import other style files */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center; /* centers horizontally */
+  align-items: center; /* centers vertically */
+  background: linear-gradient(90deg, #000000 0%, #001a33 50%, #000000 100%);
+  font-family: 'Poppins', sans-serif;
+}

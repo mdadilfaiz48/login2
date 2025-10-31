@@ -1,0 +1,94 @@
+.mav-container {
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.anchor-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 200px;
+}
+
+.anchor-container a {
+  border: 2px solid transparent;
+  padding: 5px 10px;
+  text-decoration: none;
+  color: white;
+}
+
+.anchor-container a:hover {
+  border-color: white;
+}
+form {
+  margin-top: 30px;
+}
+
+.login-container {
+  background: linear-gradient(180deg, #001f3f 0%, #003366 50%, #001a33 100%);
+  width: 30%;
+  height: 65vh;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  margin-left: 300px;
+  margin-top: 100px;
+}
+.login-container form {
+  margin-right: 50px;
+}
+
+.email p {
+  color: white;
+  font-size: 12px;
+}
+.password p {
+  color: white;
+  font-size: 12px;
+}
+.signup p {
+  color: white;
+  font-size: 12px;
+}
+
+.email input {
+  height: 30px;
+  width: 150%;
+  border-radius: 5px;
+  border: none;
+  font-size: 10px;
+  font-weight: 20px;
+}
+
+.signup button {
+  height: 30px;
+  width: 150%;
+  border-radius: 5px;
+  border: none;
+  text-align: center;
+  font-size: 10px;
+  background-color: rgb(15, 15, 15);
+  color: gray;
+  font-weight: 10px;
+  cursor: pointer;
+}
+
+.signup button:active {
+  /* The "circled" effect on click */
+  border-radius: 0; /* for sqaure need 0 and for rounded need 50px*/
+  background-color: rgb(50, 50, 50); /* Slightly lighter/different color */
+  color: white;
+  transform: scale(0.95); /* Shrinks slightly */
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.7); /* Subtle glow */
+}
+
+.password input {
+  height: 30px;
+  width: 150%;
+  border-radius: 5px;
+  border: none;
+  font-size: 10px;
+}
